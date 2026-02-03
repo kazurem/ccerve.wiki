@@ -25,8 +25,7 @@ learning experience.
 - [Thread Pool and Job Queue Architecture?](https://stackoverflow.com/questions/9611391/thread-pool-and-job-queue-architecture)
 
 ## 2. Socket Programming and TCP/IP
-There are alot of gaps in my knowledge that need to be filled regarding socket programming. This is essential making a server
-using sockets will require it.
+There are alot of gaps in my knowledge that need to be filled regarding socket programming.
 For now, I'll only focus on linux while ignoring windows. I am delaying cross-platformness until later (maybe never).
 - [RFC 9293](https://datatracker.ietf.org/doc/html/rfc9293)
 - [When is SO_LINGER(0) required?](https://stackoverflow.com/questions/3757289/when-is-tcp-option-so-linger-0-required)
