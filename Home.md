@@ -10,7 +10,7 @@ materials to implement it. Resources for this task:
 - [MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP)
 - [HTTP Resources and Specifications](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/)
 - [RFC 9110](https://datatracker.ietf.org/doc/html/rfc9110) for HTTP Semantics  
-- [RFC 9112](https://datatracker.ietf.org/doc/html/rfc9112) for HTTP/1.
+- [RFC 9112](https://datatracker.ietf.org/doc/html/rfc9112) for HTTP/1.1
 - [RFC 3986](https://datatracker.ietf.org/doc/html/rfc3986) for Uniform Resource Identifier (URI)  
 
 ### 1.2 Multiple connections at the same time
